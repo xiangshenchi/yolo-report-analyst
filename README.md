@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[English](README_EN.md)
 
 **自动分析 YOLO 目标检测模型训练结果，一键生成专业文档报告**
 
@@ -82,7 +83,8 @@ AI：
 
 ```
 yolo-report-analyst/
-├── README.md               # 项目说明
+├── README.md               # 项目说明（中文）
+├── README_EN.md            # Project documentation (English)
 ├── LICENSE                 # MIT 许可证
 ├── CONTRIBUTING.md         # 贡献指南
 ├── CHANGELOG.md            # 版本变更记录
